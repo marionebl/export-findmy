@@ -966,7 +966,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let args: Vec<String> = std::env::args().collect();
 
     let mut apple_id = String::new();
-    let mut anisette_url = "https://ani.sidestore.io".to_string();
+    let mut anisette_url = "https://anisette.lillq.me".to_string();
     let mut device_profile_path = PathBuf::from(".local/device-profile.toml");
     let mut output_dir = None;
     let mut auth_cache_path = None;
@@ -1025,7 +1025,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                 eprintln!();
                 eprintln!("Options:");
                 eprintln!("  --apple-id <email>       Apple ID email");
-                eprintln!("  --anisette-url <url>     Anisette server URL (default: https://ani.sidestore.io)");
+                eprintln!("  --anisette-url <url>     Anisette server URL (default: https://anisette.lillq.me)");
                 eprintln!(
                     "  --device-profile <path> Private device profile (default: .local/device-profile.toml)"
                 );

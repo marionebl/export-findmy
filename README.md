@@ -91,7 +91,7 @@ change rewrite the identity and password profile and increase corruption risk.
 | Flag | Description | Default |
 |------|-------------|---------|
 | `--apple-id <email>` | Apple ID email | prompted if omitted |
-| `--anisette-url <url>` | Anisette v3 server URL | `https://ani.sidestore.io` |
+| `--anisette-url <url>` | Anisette v3 server URL | `https://anisette.lillq.me` |
 | `--device-profile <path>` | Private device identity, escrow password, and local workspace | `.local/device-profile.toml` |
 | `--output-dir <dir>` | Where to write plist and json files | `<profile-dir>/keys` |
 | `--auth-cache <path>` | Plaintext authentication cache | `<profile-dir>/auth_cache.plist` |
